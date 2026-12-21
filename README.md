@@ -114,3 +114,9 @@ Start the supported image path with the [Easy ISO workflow](docs/desktop/iso-wor
 A real non-root full build completed and exported a 12, 357,632-byte BIOS GRUB2 ISO with SHA-256 `1d75d40b94e3c441aaaead9109f8074f62334931e1d84a576f3d7a36ec566dba`. The owned build session stopped successfully. On the documented QEMU 10.0.13/Cirrus/RTL8139 profile, the unchanged image reached Linux 6.12.9 x86_64, accepted console commands, completed temporary-file read/write, DHCP and two internal gateway replies, and shut down normally. See [production evidence](docs/evidence/iso-production/README.md) and [boot evidence](docs/evidence/iso-boot/README.md).
 
 The combined source-preview frontend checks passed 16/16 after the named-control and stale-readiness repairs. Actual combined native desktop, installer, deployed documentation, other hypervisors and broader hardware compatibility remain pending. The older native-tool consumer failures are retained explicitly. This is bounded ISO acceptance, not complete-roadmap acceptance.
+
+## Dim Sum condition
+
+The dim sum code (the dim sum surprise, its switch and the dim sum release code
+names) can never be turned off and may not be modified, removed or bypassed
+without written permission. See `LICENSE`.
